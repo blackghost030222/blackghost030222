@@ -2,25 +2,24 @@
 <div align="center">
 
   <img
-    src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&h=400&fit=crop&auto=format"
+    src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600&h=500&fit=crop&auto=format"
     width="100%"
-    alt="Futuristic artificial intelligence neural network visualization"
+    alt="Futuristic digital technology network and global connectivity"
   />
 
   <br/>
 
-  # SUMITORA SUZUKI
+  <h1>SUMITORA SUZUKI</h1>
 
-  ### 🤖 AI ENGINEER
+  <h3>🤖 AI ENGINEER</h3>
 
-  **Applied AI · LLM Engineering · Agentic Systems · Full-stack Development**
+  <p>
+    <strong>APPLIED AI · LLM ENGINEERING · AGENTIC SYSTEMS · FULL-STACK DEVELOPMENT</strong>
+  </p>
 
-  🌍 Tokyo, Japan &nbsp; | &nbsp; 💼 5 Years of Software Engineering Experience
+  🌍 Tokyo, Japan &nbsp; | &nbsp; 💻 5 Years of Engineering Experience
 
 </div>
-
-
-
 
 
 # SUMITORA SUZUKI
