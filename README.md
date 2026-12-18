@@ -6,45 +6,6 @@
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=19&duration=2800&pause=900&color=8BE9FD&center=true&vCenter=true&width=700&lines=AI+ENGINEER+%2F+SYSTEM+ARCHITECT;BUILDING+INTELLIGENT+DIMENSIONS;LLMs+%C2%B7+AGENTIC+SYSTEMS+%C2%B7+GENERATIVE+AI;FROM+ABSTRACT+IDEAS+TO+REAL+SYSTEMS" />
-
-<br/><br/>
-
-# SUMITORA SUZUKI
-
-### 🤖 AI ENGINEER
-
-**Applied AI · LLM Engineering · Agentic Systems · Full-stack Development**
-
-🌍 Tokyo, Japan &nbsp; ◈ &nbsp; 5 Years of Engineering Experience
-
-<br/>
-
-</div>
-
----
-
-### ◈ THE NEXT DIMENSION
-
-I build intelligent systems at the intersection of artificial intelligence, software engineering, and autonomous technologies.
-
-My work explores how LLMs, agentic architectures, retrieval systems, and intelligent automation can transform complex ideas into practical, production-ready applications.
-
-### ⟡ EXPLORE MY TECHNICAL UNIVERSE
-
-- 🧠 **Artificial Intelligence** — LLMs, Generative AI, RAG, AI Agents
-- 🌀 **Agentic Systems** — Autonomous Workflows, Tool Calling, Browser Agents
-- 🔬 **AI Research & Security** — Intelligent Code Analysis, Vulnerability Detection
-- ⚡ **Full-stack Engineering** — React, Next.js, TypeScript, Python
-- ☁️ **Infrastructure** — AWS, GCP, Docker, Kubernetes
-
----
-
-<div align="center">
-
-### ∞ BEYOND THE LIMITS OF CODE
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:071D35,50:352078,100:050816&section=footer" />
-
 </div>
 
 
