@@ -1,11 +1,43 @@
  <div align="center">
 
-<!-- MULTIDIMENSIONAL ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:050816,30:171044,65:352078,100:071D35&text=BEYOND%20THE%20DIMENSION&fontColor=E9E8FF&fontSize=38&fontAlignY=38&animation=twinkling&desc=EXPLORING%20INTELLIGENCE%20BEYOND%20LIMITS&descAlignY=57&descSize=14" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:030611,25:10102C,55:352078,80:174B75,100:030611&text=BEYOND%20THE%20DIMENSION&fontColor=E9E8FF&fontSize=38&fontAlignY=38&animation=twinkling&desc=EXPLORING%20THE%20UNKNOWN%20UNIVERSE&descAlignY=58&descSize=14" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=19&duration=2800&pause=900&color=8BE9FD&center=true&vCenter=true&width=700&lines=AI+ENGINEER+%2F+SYSTEM+ARCHITECT;BUILDING+INTELLIGENT+DIMENSIONS;LLMs+%C2%B7+AGENTIC+SYSTEMS+%C2%B7+GENERATIVE+AI;FROM+ABSTRACT+IDEAS+TO+REAL+SYSTEMS" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=19&duration=2800&pause=900&color=8BE9FD&center=true&vCenter=true&width=750&lines=AI+ENGINEER+%2F+SYSTEM+ARCHITECT;EXPLORING+MULTIDIMENSIONAL+INTELLIGENCE;LLMs+%C2%B7+AGENTIC+SYSTEMS+%C2%B7+GENERATIVE+AI;BUILDING+BEYOND+THE+KNOWN" />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/blackghost030222)
+[![AI Engineer](https://img.shields.io/badge/AI%20ENGINEER-6D5BFF?style=for-the-badge&logo=probot&logoColor=white)](https://github.com/blackghost030222)
+
+</div>
+
+---
+
+<div align="center">
+
+### ✧ A UNIVERSE WITHOUT LIMITS ✧
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:83F3FF,50:8B5CF6,100:83F3FF" width="70%" />
+
+</div>
+
+### 🪐 EXPLORE THE DIMENSIONS
+
+| Dimension | Focus |
+|:---:|:---|
+| ◈ 01 | Artificial Intelligence |
+| ◈ 02 | Large Language Models |
+| ◈ 03 | Autonomous Agent Systems |
+| ◈ 04 | Retrieval-Augmented Generation |
+| ◈ 05 | Intelligent Automation |
+| ◈ 06 | Full-stack Engineering |
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:030611,50:352078,100:030611&section=footer" />
+
 </div>
 
 
