@@ -8,8 +8,6 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:83E8FF,50:9B6BFF,100:83E8FF" width="65%" />
-
 </div>
 
 
