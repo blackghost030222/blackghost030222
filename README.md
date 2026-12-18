@@ -1,10 +1,13 @@
+
 <div align="center">
 
   <img
-    src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=400&fit=crop"
+    src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&h=400&fit=crop&auto=format"
     width="100%"
-    alt="Abstract digital AI technology background"
+    alt="Futuristic artificial intelligence neural network visualization"
   />
+
+  <br/>
 
   # SUMITORA SUZUKI
 
@@ -14,9 +17,10 @@
 
   🌍 Tokyo, Japan &nbsp; | &nbsp; 💼 5 Years of Software Engineering Experience
 
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/blackghost030222)
-
 </div>
+
+
+
 
 
 # SUMITORA SUZUKI
