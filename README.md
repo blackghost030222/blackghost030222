@@ -1,6 +1,23 @@
- <div align="center">
+<div align="center">
 
-<img src="https://github.com/blackghost030222.png" width="150" alt="Sumitora Suzuki's GitHub avatar" />
+  <img
+    src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=400&fit=crop"
+    width="100%"
+    alt="Abstract digital AI technology background"
+  />
+
+  # SUMITORA SUZUKI
+
+  ### 🤖 AI ENGINEER
+
+  **Applied AI · LLM Engineering · Agentic Systems · Full-stack Development**
+
+  🌍 Tokyo, Japan &nbsp; | &nbsp; 💼 5 Years of Software Engineering Experience
+
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/blackghost030222)
+
+</div>
+
 
 # SUMITORA SUZUKI
 
