@@ -2,12 +2,12 @@
 <div align="center">
 
   <img
-    src="https://images.unsplash.com/photo-1676299081847-824916de030a?w=1600&h=520&fit=crop&auto=format"
+    src="./assets/ai-lab-banner.jpg"
     width="100%"
-    alt="Modern artificial intelligence and machine learning technology"
+    alt="Premium AI Research Lab"
   />
 
-  <br/>
+  <br/><br/>
 
   <h1>SUMITORA SUZUKI</h1>
 
@@ -20,6 +20,7 @@
   🌍 Tokyo, Japan &nbsp; | &nbsp; 💻 5 Years of Engineering Experience
 
 </div>
+
 
 
 
