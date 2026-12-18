@@ -2,9 +2,9 @@
 <div align="center">
 
   <img
-    src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600&h=500&fit=crop&auto=format"
+    src="https://images.unsplash.com/photo-1676299081847-824916de030a?w=1600&h=520&fit=crop&auto=format"
     width="100%"
-    alt="Futuristic digital technology network and global connectivity"
+    alt="Modern artificial intelligence and machine learning technology"
   />
 
   <br/>
@@ -20,6 +20,7 @@
   🌍 Tokyo, Japan &nbsp; | &nbsp; 💻 5 Years of Engineering Experience
 
 </div>
+
 
 
 # SUMITORA SUZUKI
